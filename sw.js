@@ -1,4 +1,4 @@
-const cacheName = 'piac-pwa-v2';
+const cacheName = 'piac-pwa-v3';
 const filesToCache = [
     '/',
     '/index.html',
